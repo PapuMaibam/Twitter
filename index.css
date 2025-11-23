@@ -1,0 +1,236 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #000;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ---------------- LEFT SIDEBAR ---------------- */
+.left-sidebar {
+  width: 90px;
+  border-right: 1px solid #eee;
+  padding: 20px 10px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.left-sidebar .logo {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.left-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.left-sidebar nav a {
+  font-size: 24px;
+  text-decoration: none;
+  color: black;
+}
+
+.post-btn {
+  background: black;
+  color: white;
+  padding: 12px;
+  font-size: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  width: 50px;
+  height: 50px;
+  margin: 20px auto;
+}
+
+.profile {
+  margin-top: 0px;
+  background: #ddd;
+  padding: 10px;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  display: inline-block;
+}
+
+/* ---------------- MAIN FEED ---------------- */
+.feed {
+  flex: 1;
+  border-right: 1px solid #eee;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #eee;
+}
+
+.tabs span {
+  width: 50%;
+  text-align: center;
+  padding: 15px;
+  cursor: pointer;
+  color: #555;
+}
+
+.tabs .active {
+  border-bottom: 3px solid #1d9bf0;
+  color: black;
+  font-weight: bold;
+}
+
+/* Tweet Box */
+.tweet-box {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.tweet-box .avatar {
+  width: 45px;
+  height: 45px;
+  background: #bbb;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.tweet-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+/* Tweet UI */
+.tweet {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.tweet-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.tweet-header .icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.tweet p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.tweet-img {
+  width: 100%;
+  height: 550px;
+  border-radius: 15px;
+  background-image: center;
+  background-size: cover;
+  margin: 10px 0;
+}
+
+/* Tweet Action Buttons */
+.tweet-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  color: #555;
+  font-size: 15px;
+}
+
+.tweet-footer .action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 20px;
+  transition: 0.2s;
+}
+
+.tweet-footer .action:hover {
+  background: #f2f2f2;
+}
+
+/* ---------------- RIGHT SIDEBAR ---------------- */
+.right-sidebar {
+  width: 350px;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  background: #f3f3f3;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.premium-box,
+.news-box {
+  background: #f6f6f6;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.news-item {
+  margin: 15px 0;
+}
+
+.news-item span {
+  color: #666;
+  font-size: 13px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 1000px) {
+  .right-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .left-sidebar {
+    width: 70px;
+  }
+  .tweet-footer {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 600px) {
+  .left-sidebar {
+    display: none;
+  }
+  .feed {
+    border: none;
+  }
+}
